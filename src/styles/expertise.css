@@ -1,0 +1,13 @@
+.expertise-list {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.expertise-box {
+  flex: 1;
+  background: var(--panel);
+  padding: 30px;
+  border-radius: var(--radius);
+  text-align: center;
+}

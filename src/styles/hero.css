@@ -1,0 +1,22 @@
+.hero-inner {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-card {
+  background: var(--panel);
+  padding: 50px;
+  border-radius: var(--radius);
+  text-align: center;
+}

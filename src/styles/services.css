@@ -1,0 +1,14 @@
+.services-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: var(--accent);
+  color: white;
+  padding: 20px;
+  border-radius: var(--radius);
+  font-weight: 700;
+}

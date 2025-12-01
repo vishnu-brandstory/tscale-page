@@ -1,0 +1,8 @@
+.skills-list {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.skills-list li {
+  margin-bottom: 8px;
+}
